@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+:root {
+  /* Colores obligatorios */
+  --color-bg: #0D121C;          /* Fondo general */
+  --color-surface: #1C2333;     /* Tarjetas de testimonios */
+  --color-footer: #1E293B;      /* Pie de página */
+  --color-accent: #D6F98A;      /* Botones, íconos, etiquetas, título destacado */
+  --color-text: #FFFFFF;        /* Títulos y texto principal */
+  --color-muted: #8A93A6;       /* Párrafos secundarios */
+  --color-on-accent: #0D121C;   /* Texto sobre fondo lima */
+  --color-error: #FF6B6B;       /* Campo de correo inválido */
+
+  /* Tipografía */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Radios de borde */
+  --radius-pill: 999px;         /* Botones, inputs, etiquetas */
+  --radius-card: 24px;          /* Tarjetas e imagen de "Nosotros" */
+}
+body{
+    background-color: var(--color-bg);
+ font-family: "inter";
+ color: var(--color-text);
+}
